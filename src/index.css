@@ -2062,7 +2062,15 @@ a.contact-card:hover {
   font-weight: 600;
   text-decoration: underline;
 }
-.success a {
+.success p a {
   color: var(--green);
   font-weight: 600;
+}
+.btn-wa {
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 10px 24px -10px rgba(37, 211, 102, 0.7);
+}
+.btn-wa:hover {
+  background: #1ebe5b;
 }

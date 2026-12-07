@@ -515,7 +515,7 @@ export function Contact() {
               <div className="success">
                 <h3>Thank you, {form.name}!</h3>
                 <p>Your enquiry has been sent. We'll get back to you shortly. For anything urgent, message us on WhatsApp.</p>
-                <a className="btn btn-primary" href={`${FIRM.whatsappUrl}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
+                <a className="btn btn-wa" href={`${FIRM.whatsappUrl}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
                   <WhatsAppIcon size={16} /> Chat on WhatsApp
                 </a>
               </div>
