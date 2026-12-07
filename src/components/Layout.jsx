@@ -282,6 +282,29 @@ function Floaters() {
 
 export default function Layout() {
   const location = useLocation();
+  // Email links: phones open their mail app (mailto works there). Computers
+  // often have no mail app set up, so open Gmail's compose window instead.
+  useEffect(() => {
+    const onClick = (e) => {
+      const a = e.target.closest?.('a[href^="mailto:"]');
+      if (!a || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      const mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+      if (mobile) return;
+      e.preventDefault();
+      const url = new URL(a.getAttribute('href'));
+      const compose = new URL('https://mail.google.com/mail/');
+      compose.searchParams.set('view', 'cm');
+      compose.searchParams.set('fs', '1');
+      compose.searchParams.set('to', decodeURIComponent(url.pathname));
+      const subject = url.searchParams.get('subject');
+      const body = url.searchParams.get('body');
+      if (subject) compose.searchParams.set('su', subject);
+      if (body) compose.searchParams.set('body', body);
+      window.open(compose.toString(), '_blank', 'noopener');
+    };
+    document.addEventListener('click', onClick);
+    return () => document.removeEventListener('click', onClick);
+  }, []);
   // Keep title, description and canonical link in step with the current page.
   useEffect(() => {
     const page = pageFor(location.pathname);
