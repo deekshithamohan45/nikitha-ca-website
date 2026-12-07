@@ -34,8 +34,6 @@ jobs:
           else echo "BASE_PATH=/${GITHUB_REPOSITORY#*/}/" >> "$GITHUB_ENV"; fi
       - name: Build (also fetches the latest news headlines)
         run: npm run build
-      - name: Single-page app fallback
-        run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -9,6 +9,7 @@
     "news": "node scripts/fetch-news.mjs",
     "prebuild": "node scripts/fetch-news.mjs",
     "build": "vite build",
+    "postbuild": "node scripts/prerender.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },

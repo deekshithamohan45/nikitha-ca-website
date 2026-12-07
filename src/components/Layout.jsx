@@ -5,6 +5,7 @@ import { Menu, X, Phone, Mail, MapPin, ArrowUp, Radio, ChevronDown, Clock } from
 import { FIRM, SERVICES } from '../data';
 import { useNews, WhatsAppIcon } from './ui';
 import { getUpcomingDeadlines } from '../lib/updates';
+import { pageFor, pageUrl } from '../seo-data';
 
 const NAV = [
   { to: '/', label: 'Home' },
@@ -278,6 +279,13 @@ function Floaters() {
 
 export default function Layout() {
   const location = useLocation();
+  // Keep title, description and canonical link in step with the current page.
+  useEffect(() => {
+    const page = pageFor(location.pathname);
+    document.title = page.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', page.description);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', pageUrl(page));
+  }, [location.pathname]);
   useEffect(() => {
     if (location.hash) {
       setTimeout(() => document.querySelector(location.hash)?.scrollIntoView({ behavior: 'smooth' }), 300);

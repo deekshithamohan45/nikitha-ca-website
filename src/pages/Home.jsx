@@ -17,7 +17,7 @@ function Hero() {
       <div className="container hero-inner">
         <motion.div className="hero-copy" initial="hidden" animate="show" variants={stagger(0.12)}>
           <motion.span variants={fadeUp} className="pill">
-            <Sparkles size={14} /> Chartered Accountant · Bengaluru, Karnataka
+            <Sparkles size={14} /> CA Nikitha M Gowda · Chartered Accountant, Bengaluru
           </motion.span>
           <motion.h1 variants={fadeUp}>
             Audit, tax and advisory,
