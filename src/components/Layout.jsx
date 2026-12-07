@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion';
-import { Menu, X, Phone, Mail, MapPin, MessageCircle, ArrowUp, Radio, ChevronDown } from 'lucide-react';
+import { Menu, X, Phone, Mail, MapPin, ArrowUp, Radio, ChevronDown, Clock } from 'lucide-react';
 import { FIRM, SERVICES } from '../data';
-import { useNews } from './ui';
+import { useNews, WhatsAppIcon } from './ui';
 import { getUpcomingDeadlines } from '../lib/updates';
 
 const NAV = [
@@ -78,6 +78,31 @@ function NewsTicker() {
   );
 }
 
+function TopBar() {
+  return (
+    <div className="topbar">
+      <div className="topbar-inner">
+        <div className="tb-group">
+          <span>
+            <MapPin size={14} /> {FIRM.location}
+          </span>
+          <span>
+            <Clock size={14} /> {FIRM.hours}
+          </span>
+        </div>
+        <div className="tb-group">
+          <a href={`mailto:${FIRM.email}`}>
+            <Mail size={14} /> {FIRM.email}
+          </a>
+          <a href={`tel:${FIRM.phoneRaw}`}>
+            <Phone size={14} /> {FIRM.phoneDisplay}
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -91,7 +116,7 @@ function Navbar() {
   }, []);
   return (
     <header className={`nav ${scrolled ? 'scrolled' : ''}`}>
-      <div className="container nav-inner">
+      <div className="nav-inner">
         <Logo />
         <nav className="nav-links">
           {NAV.map((n) =>
@@ -116,9 +141,14 @@ function Navbar() {
             )
           )}
         </nav>
-        <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-primary nav-cta">
-          <Phone size={16} /> Call now
-        </a>
+        <div className="nav-actions">
+          <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" className="nav-icon wa" aria-label="WhatsApp">
+            <WhatsAppIcon size={22} />
+          </a>
+          <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-primary nav-cta">
+            <Phone size={16} /> <span>Call now</span>
+          </a>
+        </div>
         <button className="burger" onClick={() => setOpen(!open)} aria-label="Toggle menu">
           {open ? <X /> : <Menu />}
         </button>
@@ -192,7 +222,7 @@ function Footer() {
               <Mail size={16} /> <a href={`mailto:${FIRM.email}`}>{FIRM.email}</a>
             </li>
             <li>
-              <MessageCircle size={16} />{' '}
+              <WhatsAppIcon size={16} />{' '}
               <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer">
                 WhatsApp chat
               </a>
@@ -240,7 +270,7 @@ function Floaters() {
         )}
       </AnimatePresence>
       <a className="fab fab-wa" href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-        <MessageCircle size={26} />
+        <WhatsAppIcon size={30} />
       </a>
     </div>
   );
@@ -256,6 +286,7 @@ export default function Layout() {
   return (
     <>
       <ScrollProgress />
+      <TopBar />
       <NewsTicker />
       <Navbar />
       <motion.main

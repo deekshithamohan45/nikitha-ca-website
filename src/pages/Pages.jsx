@@ -2,10 +2,10 @@ import { useState } from 'react';
 import { Link, useParams, Navigate, useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  ArrowRight, Check, ChevronDown, Phone, Mail, MapPin, MessageCircle, Clock, Send, Briefcase, ExternalLink, User,
+  ArrowRight, Check, ChevronDown, Phone, Mail, MapPin, Clock, Send, Briefcase, ExternalLink, User,
 } from 'lucide-react';
 import { FIRM, SERVICES, PRINCIPLES, ARTICLES, OPENINGS, OFFICIAL_PORTALS } from '../data';
-import { Icon, Reveal, SectionHead, PageHero } from '../components/ui';
+import { Icon, Reveal, SectionHead, PageHero, WhatsAppIcon } from '../components/ui';
 import { NewsFeed, DeadlineList } from '../components/Updates';
 import { ServiceCards, Workflow } from './Home';
 
@@ -192,7 +192,7 @@ export function ServiceDetail() {
                 <Phone size={16} /> {FIRM.phoneDisplay}
               </a>
               <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-                <MessageCircle size={16} /> WhatsApp
+                <WhatsAppIcon size={16} /> WhatsApp
               </a>
             </Reveal>
             <Reveal className="side-card">
@@ -422,7 +422,7 @@ export function Contact() {
 
   const cards = [
     { icon: Phone, label: 'Call', value: FIRM.phoneDisplay, href: `tel:${FIRM.phoneRaw}` },
-    { icon: MessageCircle, label: 'WhatsApp', value: 'Chat instantly', href: FIRM.whatsappUrl },
+    { icon: WhatsAppIcon, label: 'WhatsApp', value: 'Chat instantly', href: FIRM.whatsappUrl },
     { icon: Mail, label: 'Email', value: FIRM.email, href: `mailto:${FIRM.email}` },
     { icon: MapPin, label: 'Location', value: FIRM.location },
     { icon: Clock, label: 'Hours', value: FIRM.hours },
@@ -482,7 +482,7 @@ export function Contact() {
                     : 'Your email app should open with the enquiry filled in — just press send.'}
                 </p>
                 <a className="btn btn-primary" href={`${FIRM.whatsappUrl}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
-                  <MessageCircle size={16} /> Also send on WhatsApp
+                  <WhatsAppIcon size={16} /> Also send on WhatsApp
                 </a>
               </div>
             ) : (

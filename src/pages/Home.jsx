@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Phone, MessageCircle, CheckCircle, Sparkles, FileCheck2, TrendingUp, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Phone, CheckCircle, Sparkles, FileCheck2, TrendingUp, ShieldCheck } from 'lucide-react';
 import { FIRM, SERVICES, WORKFLOW, ARTICLES, PRINCIPLES } from '../data';
-import { Icon, Reveal, SectionHead, Counter, fadeUp, stagger } from '../components/ui';
+import { Icon, Reveal, SectionHead, Counter, fadeUp, stagger, WhatsAppIcon } from '../components/ui';
 import { NewsFeed, DeadlineList } from '../components/Updates';
 
 const WORDS = ['GST & Taxation', 'Audit & Assurance', 'Accounting', 'Business Registration', 'Payroll & Compliance'];
@@ -301,7 +301,7 @@ export default function Home() {
               <Phone size={18} /> {FIRM.phoneDisplay}
             </a>
             <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-              <MessageCircle size={18} /> WhatsApp
+              <WhatsAppIcon size={18} /> WhatsApp
             </a>
           </Reveal>
         </div>

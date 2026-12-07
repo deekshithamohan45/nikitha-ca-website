@@ -83,7 +83,7 @@ const STALE_MS = 12 * 60 * 60 * 1000; // server file older than this → also tr
 // 1) Headlines collected on the server by scripts/fetch-news.mjs (public/news.json).
 async function getServerNews() {
   try {
-    const res = await fetch(`/news.json?t=${Math.floor(Date.now() / 600000)}`, { cache: 'no-cache' });
+    const res = await fetch(`${import.meta.env.BASE_URL}news.json?t=${Math.floor(Date.now() / 600000)}`, { cache: 'no-cache' });
     if (!res.ok) return null;
     const data = await res.json();
     if (!data.items?.length) return null;

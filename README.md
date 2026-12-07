@@ -31,15 +31,18 @@ By default the form opens the visitor's email app with the enquiry filled in. To
 VITE_WEB3FORMS_KEY=your-key-here
 ```
 
-## Deploying (Render static site)
+## Hosting (GitHub Pages + canikithagowda.com)
 
-1. Push this folder to a GitHub repository. The news workflow runs only on GitHub.
-2. In GitHub, go to **Settings → Actions → General → Workflow permissions** and choose **Read and write**, so the workflow can commit `news.json`.
-3. In Render, create a **Static Site** from that repository with auto-deploy turned on. Each news commit then republishes the site.
-4. Optional: to refresh immediately, go to the **Actions** tab in GitHub, open **Update news**, and click **Run workflow**.
+- `.github/workflows/deploy.yml` builds and publishes the site to GitHub Pages on every push, **every 4 hours** (this refreshes the news headlines), and on demand from **Actions → Deploy website → Run workflow**.
+- `public/CNAME` holds the domain `canikithagowda.com`.
+- DNS at the domain provider:
+  - `A` records for `@` pointing to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`
+  - `CNAME` record for `www` pointing to `deekshithamohan45.github.io`
 
-Render settings:
+To publish a change, run:
 
-- Build command: `npm install && npm run build`
-- Publish directory: `dist`
-- Add a rewrite rule: `/*` → `/index.html` (so page refreshes on routes like `/services/accounting` work). Netlify uses the included `public/_redirects` file automatically.
+```
+git add -A
+git commit -m "Describe the change"
+git push
+```
