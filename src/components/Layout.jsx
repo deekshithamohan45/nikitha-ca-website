@@ -214,7 +214,10 @@ function Footer() {
           <h4>Contact</h4>
           <ul className="contact-list">
             <li>
-              <MapPin size={16} /> {FIRM.location}
+              <MapPin size={16} />
+              <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(FIRM.mapQuery)}`} target="_blank" rel="noopener noreferrer">
+                {FIRM.address.join(', ')}
+              </a>
             </li>
             <li>
               <Phone size={16} /> <a href={`tel:${FIRM.phoneRaw}`}>{FIRM.phoneDisplay}</a>

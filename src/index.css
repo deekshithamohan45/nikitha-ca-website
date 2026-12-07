@@ -1796,7 +1796,7 @@ a.contact-card:hover {
   border-radius: 16px;
   overflow: hidden;
   border: 1px solid var(--line);
-  height: 240px;
+  height: 320px;
 }
 .map-wrap iframe {
   width: 100%;

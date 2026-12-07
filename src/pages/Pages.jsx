@@ -424,7 +424,7 @@ export function Contact() {
     { icon: Phone, label: 'Call', value: FIRM.phoneDisplay, href: `tel:${FIRM.phoneRaw}` },
     { icon: WhatsAppIcon, label: 'WhatsApp', value: 'Chat instantly', href: FIRM.whatsappUrl },
     { icon: Mail, label: 'Email', value: FIRM.email, href: `mailto:${FIRM.email}` },
-    { icon: MapPin, label: 'Location', value: FIRM.location },
+    { icon: MapPin, label: 'Office address (tap for directions)', value: FIRM.address.join(', '), href: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(FIRM.mapQuery)}` },
     { icon: Clock, label: 'Hours', value: FIRM.hours },
   ];
 
@@ -465,8 +465,8 @@ export function Contact() {
             ))}
             <Reveal className="map-wrap">
               <iframe
-                title="Bengaluru map"
-                src="https://www.google.com/maps?q=Bengaluru,Karnataka&output=embed"
+                title={`Map: ${FIRM.address.join(", ")}`}
+                src={`https://www.google.com/maps?q=${encodeURIComponent(FIRM.mapQuery)}&z=16&output=embed`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
