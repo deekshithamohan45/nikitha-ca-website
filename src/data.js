@@ -14,6 +14,9 @@ export const FIRM = {
   whatsappUrl: 'https://wa.me/916362525474',
   email: 'nikithamuraligowda14@gmail.com',
   hours: 'Mon – Sat · 10:00 AM – 7:00 PM',
+  // Web3Forms access key: enquiries are emailed to the account that owns it.
+  // It is meant to be public (it can only send mail to that inbox).
+  web3formsKey: '8f2c53a6-1c4e-412c-9b04-b3cf4945dce9',
 };
 
 export const SERVICES = [

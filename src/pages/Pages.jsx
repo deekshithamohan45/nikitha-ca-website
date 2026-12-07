@@ -298,16 +298,58 @@ export function Updates() {
   );
 }
 
+/* ---------------- Form sending (Web3Forms) ---------------- */
+async function sendForm(subject, fields) {
+  const res = await fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({
+      access_key: import.meta.env.VITE_WEB3FORMS_KEY || FIRM.web3formsKey,
+      subject,
+      from_name: 'canikithagowda.com',
+      replyto: fields.Email,
+      botcheck: '',
+      ...fields,
+    }),
+  });
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok || !json.success) throw new Error(json.message || 'Send failed');
+}
+
+function SendError({ text }) {
+  return (
+    <p className="error">
+      Sorry, it couldn't be sent right now. Please{' '}
+      <a href={`${FIRM.whatsappUrl}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
+        send it on WhatsApp
+      </a>{' '}
+      or <a href={`mailto:${FIRM.email}?body=${encodeURIComponent(text)}`}>email {FIRM.email}</a>.
+    </p>
+  );
+}
+
 /* ---------------- Careers ---------------- */
 export function Careers() {
   const [form, setForm] = useState({ name: '', email: '', phone: '', track: OPENINGS[0].track, notes: '' });
-  const [done, setDone] = useState(false);
-  const submit = (e) => {
+  const [status, setStatus] = useState(null);
+  const text = `Career application\nName: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\nArea: ${form.track}\n\n${form.notes}`;
+  const submit = async (e) => {
     e.preventDefault();
-    const body = `Name: ${form.name}\nEmail: ${form.email}\nPhone: ${form.phone}\nArea: ${form.track}\n\n${form.notes}\n\n(Please attach your CV to this email.)`;
-    window.location.href = `mailto:${FIRM.email}?subject=${encodeURIComponent('Application: ' + form.track)}&body=${encodeURIComponent(body)}`;
-    setDone(true);
+    setStatus('sending');
+    try {
+      await sendForm(`Career application: ${form.name} (${form.track})`, {
+        Name: form.name,
+        Email: form.email,
+        Phone: form.phone || '—',
+        'Practice area': form.track,
+        'Background & notes': form.notes || '—',
+      });
+      setStatus('sent');
+    } catch {
+      setStatus('error');
+    }
   };
+  const done = status === 'sent';
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
   return (
     <>
@@ -340,10 +382,10 @@ export function Careers() {
           <Reveal className="form-card">
             {done ? (
               <div className="success">
-                <h3>Application enquiry ready</h3>
+                <h3>Application received</h3>
                 <p>
-                  Thank you, {form.name}. Your email app should open with the details filled in — attach your CV and send
-                  it to {FIRM.email}.
+                  Thank you, {form.name}. Your details have been sent. Please also email your CV to{' '}
+                  <a href={`mailto:${FIRM.email}?subject=${encodeURIComponent('CV: ' + form.name)}`}>{FIRM.email}</a>.
                 </p>
               </div>
             ) : (
@@ -375,8 +417,9 @@ export function Careers() {
                   Background & notes
                   <textarea rows={4} value={form.notes} onChange={set('notes')} />
                 </label>
-                <button className="btn btn-primary full">
-                  Submit application enquiry <Send size={16} />
+                {status === 'error' && <SendError text={text} />}
+                <button className="btn btn-primary full" disabled={status === 'sending'}>
+                  {status === 'sending' ? 'Sending…' : 'Submit application enquiry'} <Send size={16} />
                 </button>
               </form>
             )}
@@ -399,25 +442,20 @@ export function Contact() {
 
   const submit = async (e) => {
     e.preventDefault();
-    const key = import.meta.env.VITE_WEB3FORMS_KEY;
-    if (key) {
-      setStatus('sending');
-      try {
-        const r = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ access_key: key, subject: `Website enquiry: ${form.subject}`, from_name: form.name, ...form }),
-        });
-        const j = await r.json();
-        setStatus(j.success ? 'sent' : 'error');
-        return;
-      } catch {
-        setStatus('error');
-        return;
-      }
+    setStatus('sending');
+    try {
+      await sendForm(`Website enquiry: ${form.subject} — ${form.name}`, {
+        Name: form.name,
+        Email: form.email,
+        Phone: form.phone || '—',
+        Service: form.service,
+        Subject: form.subject,
+        Message: form.message,
+      });
+      setStatus('sent');
+    } catch {
+      setStatus('error');
     }
-    window.location.href = `mailto:${FIRM.email}?subject=${encodeURIComponent('Enquiry: ' + form.subject)}&body=${encodeURIComponent(text)}`;
-    setStatus('mail');
   };
 
   const cards = [
@@ -473,16 +511,12 @@ export function Contact() {
             </Reveal>
           </div>
           <Reveal className="form-card">
-            {status === 'sent' || status === 'mail' ? (
+            {status === 'sent' ? (
               <div className="success">
                 <h3>Thank you, {form.name}!</h3>
-                <p>
-                  {status === 'sent'
-                    ? `Your enquiry has been sent to ${FIRM.email}. We'll get back to you shortly.`
-                    : 'Your email app should open with the enquiry filled in — just press send.'}
-                </p>
+                <p>Your enquiry has been sent. We'll get back to you shortly. For anything urgent, message us on WhatsApp.</p>
                 <a className="btn btn-primary" href={`${FIRM.whatsappUrl}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
-                  <WhatsAppIcon size={16} /> Also send on WhatsApp
+                  <WhatsAppIcon size={16} /> Chat on WhatsApp
                 </a>
               </div>
             ) : (
@@ -517,7 +551,7 @@ export function Contact() {
                 <label>
                   Message *<textarea required rows={5} value={form.message} onChange={set('message')} />
                 </label>
-                {status === 'error' && <p className="error">Unable to send right now — please use WhatsApp or email directly.</p>}
+                {status === 'error' && <SendError text={text} />}
                 <button className="btn btn-primary full" disabled={status === 'sending'}>
                   {status === 'sending' ? 'Sending…' : 'Send enquiry'} <Send size={16} />
                 </button>

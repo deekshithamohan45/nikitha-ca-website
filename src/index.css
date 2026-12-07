@@ -2057,3 +2057,12 @@ a.contact-card:hover {
     transition-duration: 0.01ms !important;
   }
 }
+.error a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.success a {
+  color: var(--green);
+  font-weight: 600;
+}
