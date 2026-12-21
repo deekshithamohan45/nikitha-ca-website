@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { Link, useParams, Navigate, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
+import { m, AnimatePresence } from 'framer-motion';
 import {
   ArrowRight, Check, ChevronDown, Phone, Mail, MapPin, Clock, Send, Briefcase, ExternalLink, User,
 } from 'lucide-react';
-import { FIRM, SERVICES, PRINCIPLES, ARTICLES, OPENINGS, OFFICIAL_PORTALS } from '../data';
+import { FIRM, SERVICES, PRINCIPLES, OPENINGS, OFFICIAL_PORTALS } from '../data';
+import { ARTICLES } from '../lib/articles';
 import { Icon, Reveal, SectionHead, PageHero, WhatsAppIcon, LinkedInIcon } from '../components/ui';
 import { NewsFeed, DeadlineList } from '../components/Updates';
 import { ServiceCards, Workflow } from './Home';
@@ -64,7 +65,7 @@ export function About() {
                 <Reveal key={p.title} delay={i * 0.08} className="principle">
                   <Icon name={p.icon} size={22} />
                   <div>
-                    <h4>{p.title}</h4>
+                    <h3>{p.title}</h3>
                     <p>{p.detail}</p>
                   </div>
                 </Reveal>
@@ -107,7 +108,7 @@ export function Services() {
   );
 }
 
-function Faq({ q, a }) {
+export function Faq({ q, a }) {
   const [open, setOpen] = useState(false);
   return (
     <div className={`faq ${open ? 'open' : ''}`}>
@@ -116,9 +117,9 @@ function Faq({ q, a }) {
       </button>
       <AnimatePresence initial={false}>
         {open && (
-          <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }}>
+          <m.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }}>
             <p>{a}</p>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </div>
@@ -152,7 +153,7 @@ export function ServiceDetail() {
                     <Check size={16} />
                   </span>
                   <div>
-                    <h4>{x.title}</h4>
+                    <h3>{x.title}</h3>
                     <p>{x.detail}</p>
                   </div>
                 </Reveal>
@@ -166,7 +167,7 @@ export function ServiceDetail() {
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <div>
-                    <h4>{p.title}</h4>
+                    <h3>{p.title}</h3>
                     <p>{p.detail}</p>
                   </div>
                 </Reveal>
@@ -179,7 +180,7 @@ export function ServiceDetail() {
           </div>
           <aside className="detail-side">
             <Reveal className="side-card">
-              <h4>Who it's for</h4>
+              <h3>Who it's for</h3>
               <ul>
                 {s.whoItIsFor.map((w) => (
                   <li key={w}>
@@ -189,7 +190,7 @@ export function ServiceDetail() {
               </ul>
             </Reveal>
             <Reveal className="side-card dark">
-              <h4>Direct enquiry</h4>
+              <h3>Direct enquiry</h3>
               <p>Share your current status or questions with our Bengaluru desk.</p>
               <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-gold">
                 <Phone size={16} /> Call now
@@ -199,7 +200,7 @@ export function ServiceDetail() {
               </a>
             </Reveal>
             <Reveal className="side-card">
-              <h4>Other services</h4>
+              <h3>Other services</h3>
               <ul className="other">
                 {SERVICES.filter((x) => x.id !== s.id).map((x) => (
                   <li key={x.id}>
@@ -221,7 +222,6 @@ export function ServiceDetail() {
 export function Updates() {
   const [cat, setCat] = useState('All');
   const cats = ['All', ...new Set(ARTICLES.map((a) => a.category))];
-  const [openId, setOpenId] = useState(null);
   return (
     <>
       <PageHero
@@ -264,6 +264,9 @@ export function Updates() {
       <section className="section">
         <div className="container">
           <SectionHead eyebrow="Practice brief" title="Articles, reminders & FAQs" />
+          <p className="faq-pointer">
+            Looking for quick answers? <Link to="/faq">See all FAQs</Link>.
+          </p>
           <div className="chips" style={{ marginBottom: 28 }}>
             {cats.map((c) => (
               <button key={c} className={`chip ${cat === c ? 'active' : ''}`} onClick={() => setCat(c)}>
@@ -271,30 +274,23 @@ export function Updates() {
               </button>
             ))}
           </div>
-          <motion.div layout className="articles-grid">
+          <m.div layout className="articles-grid">
             {ARTICLES.filter((a) => cat === 'All' || a.category === cat).map((a) => (
-              <motion.article layout key={a.id} id={a.id} className={`article-card ${openId === a.id ? 'expanded' : ''}`}>
-                <span className="tag">{a.category}</span>
-                <h3>{a.title}</h3>
-                <p>{a.summary}</p>
-                <AnimatePresence>
-                  {openId === a.id && (
-                    <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="article-body">
-                      {a.content.map((c) => (
-                        <p key={c}>{c}</p>
-                      ))}
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-                <div className="article-meta">
-                  {a.source} · {a.date} · {a.readTime}
-                </div>
-                <button className="link-btn" onClick={() => setOpenId(openId === a.id ? null : a.id)}>
-                  {openId === a.id ? 'Show less' : 'Read note'} <ArrowRight size={14} />
-                </button>
-              </motion.article>
+              <m.div layout key={a.id}>
+                <Link to={`/articles/${a.id}`} className="article-card">
+                  <span className="tag">{a.category}</span>
+                  <h3>{a.title}</h3>
+                  <p>{a.summary}</p>
+                  <div className="article-meta">
+                    {a.source} · {a.dateLabel} · {a.readTime}
+                  </div>
+                  <span className="link-btn">
+                    Read article <ArrowRight size={14} />
+                  </span>
+                </Link>
+              </m.div>
             ))}
-          </motion.div>
+          </m.div>
         </div>
       </section>
     </>

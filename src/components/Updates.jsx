@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { m, AnimatePresence } from 'framer-motion';
 import { RefreshCw, ExternalLink, CalendarClock, Newspaper, AlertCircle } from 'lucide-react';
 import { useNews } from './ui';
 import { getUpcomingDeadlines, timeAgo } from '../lib/updates';
@@ -42,10 +42,10 @@ export function NewsFeed({ limit = 9, filters = true }) {
           ))}
         </div>
       ) : shown.length ? (
-        <motion.div layout className="news-grid">
+        <m.div layout className="news-grid">
           <AnimatePresence mode="popLayout">
             {shown.map((n, i) => (
-              <motion.a
+              <m.a
                 layout
                 key={n.link}
                 href={n.link}
@@ -60,14 +60,14 @@ export function NewsFeed({ limit = 9, filters = true }) {
                   <span className={`tag tag-${n.topic.replace(' ', '').toLowerCase()}`}>{n.topic}</span>
                   <span>{timeAgo(n.date)}</span>
                 </div>
-                <h4>{n.title}</h4>
+                <h3>{n.title}</h3>
                 <div className="news-src">
                   <Newspaper size={14} /> {n.source || 'News'} <ExternalLink size={13} />
                 </div>
-              </motion.a>
+              </m.a>
             ))}
           </AnimatePresence>
-        </motion.div>
+        </m.div>
       ) : (
         <div className="news-empty">
           <AlertCircle size={20} />
@@ -94,7 +94,7 @@ export function DeadlineList({ days = 60, limit = 8 }) {
   return (
     <div className="deadlines">
       {list.map((d, i) => (
-        <motion.div
+        <m.div
           key={d.title + d.date}
           className={`deadline ${d.daysLeft <= 3 ? 'urgent' : d.daysLeft <= 10 ? 'soon' : ''}`}
           initial={{ opacity: 0, x: -20 }}
@@ -114,7 +114,7 @@ export function DeadlineList({ days = 60, limit = 8 }) {
             <CalendarClock size={14} />
             {d.daysLeft === 0 ? 'Today' : d.daysLeft === 1 ? 'Tomorrow' : `${d.daysLeft} days`}
           </div>
-        </motion.div>
+        </m.div>
       ))}
       <p className="fine">
         Statutory default due dates, recalculated daily. Government extensions may apply — confirm on the official portal.

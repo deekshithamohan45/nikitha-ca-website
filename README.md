@@ -19,9 +19,22 @@ npm run build    # production build in dist/
   - Backup: if `news.json` is more than 12 hours old, the browser also tries to fetch live headlines through public proxies.
 - **Compliance calendar**: due dates (GSTR-1/3B, TDS, PF/ESI, advance tax, ITR, ROC, …) are calculated from today's date, so the list moves forward on its own each day. Rules are in `src/lib/updates.js`.
 
+## Adding an article (no coding needed)
+
+Articles are plain text files in `src/content/articles/`. Each one gets its own page at `canikithagowda.com/articles/<file-name>/`, is listed on the home and Updates pages, and is added to the sitemap automatically.
+
+1. On GitHub, open the repository → `src/content/articles` → **Add file → Create new file**.
+2. Name the file with lowercase words and dashes, ending in `.md`, for example `gst-due-dates-2027.md`.
+3. Open `_TEMPLATE.md` in the same folder, copy its top part (from the first `---` to the end of the example text), paste it into the new file and change it:
+   - `title`, `summary` (shown on cards and in Google), `author`
+   - `category`: Articles, Regulatory Updates, Tax Calendar or FAQs
+   - `date`: year-month-day, for example `2027-01-15` (newest articles appear first)
+4. Write the article below the second `---`. Leave a blank line between paragraphs. Start a sub-heading with `## `, a bullet with `- `, and put **bold** text between `**`.
+5. Click **Commit changes**. The site rebuilds and the article is live in about 2 minutes.
+
 ## Editing content
 
-All text (services, articles, openings, contact details) is in `src/data.js`.
+Services, area pages, FAQs, openings and contact details are in `src/data.js`. Articles are in `src/content/articles/`.
 
 ## Contact form
 

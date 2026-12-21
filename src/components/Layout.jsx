@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion';
+import { AnimatePresence, m, useScroll, useSpring } from 'framer-motion';
 import { Menu, X, Phone, Mail, MapPin, ArrowUp, Radio, ChevronDown, Clock } from 'lucide-react';
-import { FIRM, SERVICES } from '../data';
+import { FIRM, SERVICES, LOCATIONS } from '../data';
 import { useNews, WhatsAppIcon, LinkedInIcon } from './ui';
 import { getUpcomingDeadlines } from '../lib/updates';
-import { pageFor, pageUrl } from '../seo-data';
+import { buildPages, pageFor, pageUrl } from '../seo-data';
+import { ARTICLES } from '../lib/articles';
+
+const PAGES = buildPages(ARTICLES);
 
 const NAV = [
   { to: '/', label: 'Home' },
@@ -18,7 +21,7 @@ const NAV = [
 
 export function Logo({ light }) {
   return (
-    <Link to="/" className={`logo ${light ? 'light' : ''}`} aria-label={FIRM.name}>
+    <Link to="/" className={`logo ${light ? 'light' : ''}`}>
       <span className="logo-mark">
         <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden>
           <defs>
@@ -172,7 +175,7 @@ function Navbar() {
           <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" className="nav-icon wa" aria-label="WhatsApp">
             <WhatsAppIcon size={22} />
           </a>
-          <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-primary nav-cta">
+          <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-primary nav-cta" aria-label="Call now">
             <Phone size={16} /> <span>Call now</span>
           </a>
         </div>
@@ -182,23 +185,23 @@ function Navbar() {
       </div>
       <AnimatePresence>
         {open && (
-          <motion.nav
+          <m.nav
             className="mobile-nav"
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
           >
             {NAV.map((n, i) => (
-              <motion.div key={n.to} initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: i * 0.05 }}>
+              <m.div key={n.to} initial={{ x: -20, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ delay: i * 0.05 }}>
                 <NavLink to={n.to} end={n.to === '/'}>
                   {n.label}
                 </NavLink>
-              </motion.div>
+              </m.div>
             ))}
             <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-primary">
               <Phone size={16} /> Call now
             </a>
-          </motion.nav>
+          </m.nav>
         )}
       </AnimatePresence>
     </header>
@@ -217,17 +220,20 @@ function Footer() {
           </p>
         </div>
         <div>
-          <h4>Navigation</h4>
+          <h3 className="footer-h">Navigation</h3>
           <ul>
             {NAV.map((n) => (
               <li key={n.to}>
                 <Link to={n.to}>{n.label}</Link>
               </li>
             ))}
+            <li>
+              <Link to="/faq">FAQs</Link>
+            </li>
           </ul>
         </div>
         <div>
-          <h4>Services</h4>
+          <h3 className="footer-h">Services</h3>
           <ul>
             {SERVICES.map((s) => (
               <li key={s.id}>
@@ -237,7 +243,17 @@ function Footer() {
           </ul>
         </div>
         <div>
-          <h4>Contact</h4>
+          <h3 className="footer-h">Areas we serve</h3>
+          <ul>
+            {LOCATIONS.map((l) => (
+              <li key={l.id}>
+                <Link to={`/areas/${l.id}`}>CA in {l.name}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3 className="footer-h">Contact</h3>
           <ul className="contact-list">
             <li>
               <MapPin size={16} />
@@ -279,7 +295,7 @@ function Footer() {
 function ScrollProgress() {
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 25 });
-  return <motion.div className="scroll-progress" style={{ scaleX }} />;
+  return <m.div className="scroll-progress" style={{ scaleX }} />;
 }
 
 function Floaters() {
@@ -293,7 +309,7 @@ function Floaters() {
     <div className="floaters">
       <AnimatePresence>
         {show && (
-          <motion.button
+          <m.button
             className="fab fab-top"
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
@@ -302,7 +318,7 @@ function Floaters() {
             aria-label="Back to top"
           >
             <ArrowUp size={20} />
-          </motion.button>
+          </m.button>
         )}
       </AnimatePresence>
       <a className="fab fab-wa" href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
@@ -339,7 +355,7 @@ export default function Layout() {
   }, []);
   // Keep title, description and canonical link in step with the current page.
   useEffect(() => {
-    const page = pageFor(location.pathname);
+    const page = pageFor(PAGES, location.pathname);
     document.title = page.title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', page.description);
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', pageUrl(page));
@@ -355,14 +371,14 @@ export default function Layout() {
       <TopBar />
       <NewsTicker />
       <Navbar />
-      <motion.main
+      <m.main
         key={location.pathname}
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
       >
         <Outlet />
-      </motion.main>
+      </m.main>
       <Footer />
       <Floaters />
     </>

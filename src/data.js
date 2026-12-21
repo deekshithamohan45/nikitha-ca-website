@@ -205,77 +205,6 @@ export const PRINCIPLES = [
   { icon: 'Scale', title: 'Ethical conduct', detail: 'Transparent scope, honest advice, and confidentiality in every engagement.' },
 ];
 
-export const ARTICLES = [
-  {
-    id: 'month-end-reconciliation-habits',
-    category: 'Articles',
-    title: 'Building Clean Month-End Reconciliation Habits for Growing Businesses',
-    date: 'December 2026',
-    source: 'Nikitha Knowledge Centre',
-    readTime: '4 min read',
-    summary: 'Practical steps to align bank statements, sub-ledgers, and tax records at the close of each accounting cycle.',
-    content: [
-      'Many year-end audit delays stem from small uninvestigated differences accumulated over twelve months. Establishing a disciplined monthly close checklist prevents minor posting errors from compounding.',
-      'Start with bank and payment-gateway reconciliations within the first five working days of the following month. Every unmatched deposit or fee should be traced back to an invoice or voucher immediately.',
-      'Next, align GST outward and inward registers with the general ledger before filing monthly returns. Consistent monthly reconciliation ensures that financial statements remain reliable throughout the year.',
-    ],
-  },
-  {
-    id: 'audit-readiness-checklist',
-    category: 'Articles',
-    title: 'Preparing Working Papers Ahead of a Financial Statement Review',
-    date: 'November 2026',
-    source: 'Nikitha Knowledge Centre',
-    readTime: '5 min read',
-    summary: 'How structured schedules for fixed assets, receivables, payables, and statutory dues streamline audit reviews.',
-    content: [
-      'An organised audit file saves significant management bandwidth during statutory or internal reviews. Rather than assembling documents ad hoc, maintain a digital index mapped to major balance sheet heads.',
-      'Key schedules include a fixed asset register with invoice references, aged receivable and payable listings, loan sanction letters with interest workings, and a summary of statutory dues payable and paid.',
-      'When supporting documents are indexed cleanly, review discussions can focus on accounting judgements and internal controls rather than document retrieval.',
-    ],
-  },
-  {
-    id: 'official-portal-verification',
-    category: 'Regulatory Updates',
-    title: 'Verifying Notifications & Circulars Directly on Official Government Portals',
-    date: 'December 2026',
-    source: 'CBIC / Income Tax India / MCA',
-    readTime: '3 min read',
-    summary: 'Always cross-check circulars, notifications, and procedural updates on official portals before relying on secondary summaries.',
-    content: [
-      'Tax and corporate compliance rules evolve through official notifications, circulars, and portal advisories issued by the Central Board of Indirect Taxes and Customs (CBIC), the Income Tax Department, and the Ministry of Corporate Affairs (MCA).',
-      'Before acting on forwarded summaries or social media posts, verify the notification number, effective date, and applicability criteria directly on the respective official portal or consult a qualified professional.',
-    ],
-  },
-  {
-    id: 'recurring-compliance-cadence',
-    category: 'Tax Calendar',
-    title: 'Recurring Monthly, Quarterly & Annual Compliance Cadence',
-    date: 'FY 2026–27 Reference',
-    source: 'Statutory Compliance Guide',
-    readTime: '3 min read',
-    summary: 'Structuring internal cut-off dates ahead of monthly tax/payroll cycles, quarterly reviews, and annual financial closures.',
-    content: [
-      'A reliable compliance calendar works backward from statutory filing cycles by setting internal data cut-off dates at least five to seven days earlier.',
-      'Monthly cadence: Close sales/purchase registers, reconcile bank accounts, validate payroll inputs, and verify TDS/TCS and PF/ESI workings.',
-      'Quarterly & Annual cadence: Review advance tax estimations, reconcile annual tax credit statements against books of account, and prepare year-end financial statements and audit schedules.',
-    ],
-  },
-  {
-    id: 'initial-consultation',
-    category: 'FAQs',
-    title: 'What Information Helps During an Initial Consultation?',
-    date: 'General Guidance',
-    source: 'Nikitha Practice Desk',
-    readTime: '2 min read',
-    summary: 'A brief summary of your entity type, nature of operations, key compliance area, and current record-keeping status is a helpful starting point.',
-    content: [
-      'To make an initial discussion productive, share your entity structure (Proprietorship, Partnership, LLP, or Company), nature of business activity, and the specific areas where you need support.',
-      'If you have existing registrations or financial records, noting which accounting system you use helps us outline an appropriate engagement workflow.',
-    ],
-  },
-];
-
 export const OPENINGS = [
   { title: 'Articled Assistant', track: 'Audit & Assurance / Articleship', type: 'Articleship', detail: 'Hands-on exposure to statutory and internal audits, working papers, and tax audit documentation.' },
   { title: 'Accounts Executive', track: 'Accounting & GST', type: 'Full-time', detail: 'Bookkeeping, GST return preparation, reconciliations, and monthly close support.' },
@@ -290,4 +219,76 @@ export const OFFICIAL_PORTALS = [
   { name: 'EPFO', url: 'https://www.epfindia.gov.in/', note: 'Provident Fund compliance' },
   { name: 'ESIC', url: 'https://www.esic.gov.in/', note: 'Employee State Insurance' },
   { name: 'ICAI', url: 'https://www.icai.org/', note: 'Institute announcements' },
+];
+
+// Areas served — each gets its own page at /areas/<id>/.
+export const LOCATIONS = [
+  {
+    id: 'yelahanka',
+    name: 'Yelahanka',
+    intro: [
+      'Yelahanka is one of North Bengaluru’s busiest neighbourhoods, home to salaried professionals, shop owners, consultants and small manufacturers. Each of these needs dependable help with returns, books and registrations through the year.',
+      'From our office in Honnenahalli, next to Rajanukunte, we support individuals and businesses in Yelahanka, Yelahanka New Town and the surrounding layouts with income tax returns, GST compliance, accounting, audits and new business registrations.',
+    ],
+    focus: ['Income tax returns for salaried individuals and professionals', 'GST registration and monthly or quarterly return filing for shops and service businesses', 'Bookkeeping and financial statements for small businesses', 'Company, LLP and partnership registration'],
+  },
+  {
+    id: 'rajanukunte',
+    name: 'Rajanukunte',
+    intro: [
+      'Our practice is based in Honnenahalli, right beside Rajanukunte on Doddaballapur Road, which makes us the nearby Chartered Accountant for residents and businesses in Rajanukunte and the villages and layouts around it.',
+      'Whether you are filing your first income tax return, registering a new business, or need regular GST and payroll compliance, you can meet us in person or share documents digitally — whichever is easier for you.',
+    ],
+    focus: ['First-time and regular income tax return filing', 'GST registration and returns for local traders and service providers', 'New business set-up: proprietorship, partnership, LLP or company', 'Payroll, PF and ESI compliance for growing teams'],
+  },
+  {
+    id: 'doddaballapur-road',
+    name: 'Doddaballapur Road',
+    intro: [
+      'The Doddaballapur Road corridor is home to factories, warehouses, logistics firms and fast-growing residential layouts. Businesses here often have more involved compliance needs: GST on high-volume purchases and sales, TDS on contractor payments, and payroll for larger workforces.',
+      'We help enterprises along Doddaballapur Road keep their books reconciled, file GST and TDS returns on time, prepare for statutory and tax audits, and manage PF and ESI for their employees.',
+    ],
+    focus: ['GST reconciliation and return filing for manufacturers and traders', 'TDS/TCS computation and quarterly returns', 'Statutory, tax and internal audit support', 'Payroll processing with PF and ESI filings'],
+  },
+  {
+    id: 'devanahalli',
+    name: 'Devanahalli',
+    intro: [
+      'With the airport and new business parks nearby, Devanahalli has become one of North Bengaluru’s fastest-growing areas for new companies, startups, hospitality and real-estate businesses.',
+      'We support founders and businesses in Devanahalli with choosing the right entity, incorporation, GST registration, accounting set-up and ongoing compliance, so the paperwork keeps pace with the growth.',
+    ],
+    focus: ['Company and LLP incorporation with post-registration compliance', 'GST registration and returns', 'Accounting set-up and monthly bookkeeping', 'Income tax and advance tax planning'],
+  },
+];
+
+// General questions for the FAQ page (service-specific FAQs live on each service).
+export const GENERAL_FAQS = [
+  {
+    q: 'When is GST registration mandatory?',
+    a: 'Generally, registration is required once aggregate turnover crosses ₹40 lakh for businesses supplying goods, or ₹20 lakh for service providers, in Karnataka. Some businesses must register regardless of turnover — for example inter-state suppliers of goods and sellers on e-commerce platforms. Limits and exceptions change, so we confirm what applies to your business before you apply.',
+  },
+  {
+    q: 'What is the due date for filing an income tax return?',
+    a: 'For most individuals whose accounts do not need an audit, the due date is usually 31 July after the end of the financial year. Businesses that require a tax audit generally have until 31 October. The government sometimes extends these dates, so check the current year’s deadline or our compliance calendar.',
+  },
+  {
+    q: 'Which documents do I need to file my income tax return?',
+    a: 'Typically your PAN and Aadhaar, Form 16 from your employer (if salaried), your Annual Information Statement (AIS) and Form 26AS, bank statements and interest certificates, proofs of tax-saving investments, and statements for any capital gains or rental income.',
+  },
+  {
+    q: 'What happens if a GST return is filed late?',
+    a: 'Late filing attracts a late fee for each day of delay and interest on any tax paid late. Later returns can also get blocked until earlier ones are filed. If you have missed returns, it is best to bring them up to date as soon as possible to limit the fees.',
+  },
+  {
+    q: 'Should I register as a proprietorship, partnership, LLP or private limited company?',
+    a: 'It depends on how many owners there are, the liability protection you need, plans to raise investment, and the compliance you are comfortable with. A proprietorship is simplest; an LLP or private limited company offers limited liability with more compliance. We walk through the trade-offs for your situation before you register.',
+  },
+  {
+    q: 'Do I have to visit the office?',
+    a: 'Not necessarily. Documents can be shared digitally and many discussions can happen over a call. If you prefer to meet in person, please call ahead to arrange a time at our Honnenahalli office.',
+  },
+  {
+    q: 'How are fees decided?',
+    a: 'Fees depend on the scope of work, the volume of transactions and how often filings are needed. After understanding your requirement, we share the scope and fee clearly before starting.',
+  },
 ];

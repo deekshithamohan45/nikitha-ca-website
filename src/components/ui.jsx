@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { motion, useInView } from 'framer-motion';
+import { m, useInView } from 'framer-motion';
 import { Receipt, Calculator, ShieldCheck, Building2, Users, BadgeCheck, FileSearch, CalendarCheck, Scale, Circle } from 'lucide-react';
 
 const Icons = { Receipt, Calculator, ShieldCheck, Building2, Users, BadgeCheck, FileSearch, CalendarCheck, Scale };
@@ -21,7 +21,7 @@ export const stagger = (s = 0.1) => ({
 });
 
 export function Reveal({ children, delay = 0, className, as = 'div', y = 32 }) {
-  const M = motion[as];
+  const M = m[as];
   return (
     <M
       className={className}
@@ -51,16 +51,16 @@ export function PageHero({ eyebrow, title, text, children }) {
       <div className="blob b1" />
       <div className="blob b2" />
       <div className="container">
-        <motion.div initial="hidden" animate="show" variants={stagger(0.12)}>
+        <m.div initial="hidden" animate="show" variants={stagger(0.12)}>
           {eyebrow && (
-            <motion.span variants={fadeUp} className="eyebrow light">
+            <m.span variants={fadeUp} className="eyebrow light">
               {eyebrow}
-            </motion.span>
+            </m.span>
           )}
-          <motion.h1 variants={fadeUp}>{title}</motion.h1>
-          {text && <motion.p variants={fadeUp}>{text}</motion.p>}
-          {children && <motion.div variants={fadeUp}>{children}</motion.div>}
-        </motion.div>
+          <m.h1 variants={fadeUp}>{title}</m.h1>
+          {text && <m.p variants={fadeUp}>{text}</m.p>}
+          {children && <m.div variants={fadeUp}>{children}</m.div>}
+        </m.div>
       </div>
     </section>
   );

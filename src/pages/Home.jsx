@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { ArrowRight, Phone, CheckCircle, Sparkles, FileCheck2, TrendingUp, ShieldCheck } from 'lucide-react';
-import { FIRM, SERVICES, WORKFLOW, ARTICLES, PRINCIPLES } from '../data';
+import { FIRM, SERVICES, WORKFLOW, PRINCIPLES } from '../data';
+import { ARTICLES } from '../lib/articles';
 import { Icon, Reveal, SectionHead, Counter, fadeUp, stagger, WhatsAppIcon } from '../components/ui';
 import { NewsFeed, DeadlineList } from '../components/Updates';
 
@@ -15,28 +16,28 @@ function Hero() {
       <div className="blob b3" />
       <div className="grid-bg" />
       <div className="container hero-inner">
-        <motion.div className="hero-copy" initial="hidden" animate="show" variants={stagger(0.12)}>
-          <motion.span variants={fadeUp} className="pill">
+        <m.div className="hero-copy" initial="hidden" animate="show" variants={stagger(0.12)}>
+          <m.span variants={fadeUp} className="pill">
             <Sparkles size={14} /> CA Nikitha M Gowda · Chartered Accountant, Bengaluru
-          </motion.span>
-          <motion.h1 variants={fadeUp}>
+          </m.span>
+          <m.h1 variants={fadeUp}>
             Audit, tax and advisory,
             <br />
             <span className="grad-text">done to the standard.</span>
-          </motion.h1>
-          <motion.p variants={fadeUp} className="lead">
+          </m.h1>
+          <m.p variants={fadeUp} className="lead">
             Clear, reliable support across GST and direct taxation, accounting, audit and assurance, business
             registration, payroll, and statutory compliance — with direct partner attention on every engagement.
-          </motion.p>
-          <motion.div variants={fadeUp} className="hero-ctas">
+          </m.p>
+          <m.div variants={fadeUp} className="hero-ctas">
             <Link to="/contact" className="btn btn-gold">
               Book a consultation <ArrowRight size={18} />
             </Link>
             <Link to="/services" className="btn btn-ghost">
               Explore services
             </Link>
-          </motion.div>
-          <motion.div variants={fadeUp} className="hero-rotator">
+          </m.div>
+          <m.div variants={fadeUp} className="hero-rotator">
             <span>Expertise in</span>
             <div className="rotator">
               <div className="rotator-track">
@@ -45,10 +46,10 @@ function Hero() {
                 ))}
               </div>
             </div>
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
 
-        <motion.div
+        <m.div
           className="hero-visual"
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -63,7 +64,7 @@ function Hero() {
             </div>
             <div className="hc-bars">
               {[62, 85, 48, 92, 74, 88, 96].map((h, i) => (
-                <motion.span
+                <m.span
                   key={i}
                   initial={{ height: 0 }}
                   animate={{ height: `${h}%` }}
@@ -73,39 +74,39 @@ function Hero() {
             </div>
             <div className="hc-rows">
               {['GSTR-1 reconciled', 'TDS challans verified', 'Books closed for the month'].map((t, i) => (
-                <motion.div
+                <m.div
                   key={t}
                   initial={{ opacity: 0, x: 20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 1.3 + i * 0.2 }}
                 >
                   <CheckCircle size={16} /> {t}
-                </motion.div>
+                </m.div>
               ))}
             </div>
           </div>
-          <motion.div className="hero-card float f1" animate={{ y: [0, -14, 0] }} transition={{ duration: 5, repeat: Infinity }}>
+          <m.div className="hero-card float f1" animate={{ y: [0, -14, 0] }} transition={{ duration: 5, repeat: Infinity }}>
             <FileCheck2 size={22} />
             <div>
               <strong>ITR & GST</strong>
               <small>Filed on time</small>
             </div>
-          </motion.div>
-          <motion.div className="hero-card float f2" animate={{ y: [0, 14, 0] }} transition={{ duration: 6, repeat: Infinity }}>
+          </m.div>
+          <m.div className="hero-card float f2" animate={{ y: [0, 14, 0] }} transition={{ duration: 6, repeat: Infinity }}>
             <ShieldCheck size={22} />
             <div>
               <strong>Audit ready</strong>
               <small>Indexed working papers</small>
             </div>
-          </motion.div>
-          <motion.div className="hero-card float f3" animate={{ y: [0, -10, 0] }} transition={{ duration: 4.5, repeat: Infinity }}>
+          </m.div>
+          <m.div className="hero-card float f3" animate={{ y: [0, -10, 0] }} transition={{ duration: 4.5, repeat: Infinity }}>
             <TrendingUp size={22} />
             <div>
               <strong>Clear reporting</strong>
               <small>Monthly P&L visibility</small>
             </div>
-          </motion.div>
-        </motion.div>
+          </m.div>
+        </m.div>
       </div>
     </section>
   );
@@ -170,7 +171,7 @@ export function Workflow({ dark }) {
       {WORKFLOW.map((w, i) => (
         <Reveal key={w.title} delay={i * 0.08} className="wf-step">
           <span className="wf-num">{String(i + 1).padStart(2, '0')}</span>
-          <h4>{w.title}</h4>
+          <h3>{w.title}</h3>
           <p>{w.detail}</p>
         </Reveal>
       ))}
@@ -224,7 +225,7 @@ export default function Home() {
                 <Reveal key={p.title} delay={i * 0.08} className="principle">
                   <Icon name={p.icon} size={22} />
                   <div>
-                    <h4>{p.title}</h4>
+                    <h3>{p.title}</h3>
                     <p>{p.detail}</p>
                   </div>
                 </Reveal>
@@ -275,12 +276,12 @@ export default function Home() {
           <div className="articles-grid">
             {ARTICLES.slice(0, 3).map((a, i) => (
               <Reveal key={a.id} delay={i * 0.1}>
-                <Link to={`/updates#${a.id}`} className="article-card">
+                <Link to={`/articles/${a.id}`} className="article-card">
                   <span className="tag">{a.category}</span>
                   <h3>{a.title}</h3>
                   <p>{a.summary}</p>
                   <div className="article-meta">
-                    {a.date} · {a.readTime}
+                    {a.dateLabel} · {a.readTime}
                   </div>
                 </Link>
               </Reveal>
