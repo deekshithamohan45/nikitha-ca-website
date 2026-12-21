@@ -59,7 +59,7 @@ export function buildPages(articles = []) {
     ...LOCATIONS.map((l) => ({
       path: `/areas/${l.id}`,
       title: `Chartered Accountant in ${l.name}, Bengaluru | ${NAME}`,
-      description: `CA in ${l.name}, Bengaluru — income tax returns, GST registration and filing, accounting, audit, company registration and payroll compliance by CA Nikitha M Gowda.`,
+      description: `CA in ${l.name}${l.altName ? ` (${l.altName})` : ''}, Bengaluru — income tax returns, GST registration and filing, accounting, audit, company registration and payroll compliance by CA Nikitha M Gowda.`,
       priority: '0.8',
     })),
     {

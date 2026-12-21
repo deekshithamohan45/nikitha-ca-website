@@ -235,6 +235,8 @@ export const LOCATIONS = [
   {
     id: 'rajanukunte',
     name: 'Rajanukunte',
+    // Other spelling people search for; used only in Google's description, not shown on the page.
+    altName: 'Rajankunte',
     intro: [
       'Our practice is based in Honnenahalli, right beside Rajanukunte on Doddaballapur Road, which makes us the nearby Chartered Accountant for residents and businesses in Rajanukunte and the villages and layouts around it.',
       'Whether you are filing your first income tax return, registering a new business, or need regular GST and payroll compliance, you can meet us in person or share documents digitally — whichever is easier for you.',

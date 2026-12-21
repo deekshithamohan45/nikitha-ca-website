@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T04:20:11.195Z",
-  "count": 60,
+  "updatedAt": "2026-12-21T04:38:00.187Z",
+  "count": 75,
   "items": [
     {
       "title": "FM Sitharaman to Introduce 3 GST Amendment Bills in Lok Sabha Today",
@@ -15,6 +15,13 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMEtRSFY5aUVHTlNEV1JNUmk3c21JQmF6VTh4NUZ3c0NhSlY4Z25XR0ZoTUZsNWpsNU5vS1JHcl9pczVQSEpORWx6N21CcnlIN0xxYkJ1MExhZVliZXhjcWRsVkM3RFkzdUp1QnRfdmYwU2RxWDhHZVBvOV9KaEpkUHF4bDFQclBHTzctOHMtZ2dEcU5GOV9TUEp2YzdmeDJNa3FERVExb3BlZ1BqQ1lKbjdkcFlqenJpbFdmTQ?oc=5",
       "date": "2026-12-21T03:38:00.000Z",
       "topic": "GST"
+    },
+    {
+      "title": "NCLT directs ROC to process Reliance Comms AGM extension application",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmdxS01YUmt6M3poaHFUSnpSbkJ5SXZ6ckkwRHBDeUlDNU5HR1lmTWtyUzZ2eWlnZ041cGRmUmgtUnhHOTg4cVZEay1uZjRmVDAtVGQzaXJhbFVLWlpOemtrNlZ5VkFFRkJTX2s4bmU1OFY3QTk1WGM1elI4Y3BJVUQ3TW9OejVMRlhna3ZWYU12SW9PLWJBTi1rcWU0c0hyN1B5M0hoWHRRb1VPWDFDU1NCSEowSy0zWlRKUTRjOW8?oc=5",
+      "date": "2026-12-20T11:31:17.000Z",
+      "topic": "MCA"
     },
     {
       "title": "FM Sitharaman to introduce GST Bills in Lok Sabha on Monday",
@@ -66,11 +73,18 @@
       "topic": "Official"
     },
     {
-      "title": "57th GST Council's Proposed Return Reforms: New Rules 60(6A), 61(1A), 61(1B), 86C, 86D and DRC-03 Changes",
-      "source": "TaxCorp AI",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSG02dEF2VGJ1ZTNRY0xsRjBXRmJqMHFBY1FLZV8zNy1IU05WNUh0UEx5cGE5SG1VRG4yR1ZWY0tSSmRQYTNXMWppODlHeDBHb2ZwT0hZTGpMZ3dxTVVLa1puRGk3QXRCa1FpUzA5NjFXZy01TVN5ZjAwTG5vZmVSVUswaS1DQ25JeTR0X1hnR09JVDZ3d013RmlBeXVQT05PZjk4R1Y0TXZRc1k5?oc=5",
-      "date": "2026-12-19T15:05:58.000Z",
-      "topic": "GST"
+      "title": "ROC J&K Registrar Urges Bandipora Youth to Enrol Under PM Internship Scheme",
+      "source": "Kashmir Indepth",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQU5lSV9TMUNPTTF2SlJ2LTRRN0pqZVhaNzU1UUVHRHFDbXBlVmVEdkl4TEY5a01vSDNRM0phb21OcmFuTGZUMkFOd1ZlUWcyYkY2ZklCaVhPbDJHT29VMEJoRXZTOWxTd1gtWmZWZDRTdnFjejRmOEZ4dUQ5UG10ejRvMS0tUFl3N19GRXRQb2tDTkstenA4bFppcHFQcURXYVc1STlNeUlmcFJaa2dYUGhkcWZlTXBn?oc=5",
+      "date": "2026-12-19T14:57:13.000Z",
+      "topic": "MCA"
+    },
+    {
+      "title": "Plans AI-Driven Upgrade to MCA21 Portal to Simplify Corporate Filings and Compliance, New Portal to Be Named MCA4U",
+      "source": "StudyCafe",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYVJvQTNtZXFOOXFGYzJJOFI1VTRrVzhOSHpoS2lIbVdTRFJWNVJfM1U2T3A4dzlSdHJRZ2ExcGdZYVozN2VESEQ3alcyc0FxRzJCSTVjTGtwUUtZNUVTdFBkandLNmliVFlKUHJ4RmpKMmx6WlBHM2RNVUN5QUZDd3IyQi11RlBQbm0tbVZ6N3UweWRDQzdIQy1wcnBvV1ludU9KS2NHcW1BVTg3UXlTaUhzQXNNYlRCNTgtSnljaGVaYzY0eTFnOGprV0JlLUF5SUR4cmpPazQta2Z3RFQ4?oc=5",
+      "date": "2026-12-19T12:35:47.000Z",
+      "topic": "MCA"
     },
     {
       "title": "GST Changes from 1st January 2027: RCM E-Invoicing and Longer E-Way Bill Numbers",
@@ -113,6 +127,13 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNk1YTjVkUG12UkFnQTBOM28wQWFETGVNVTFwcjJSSEd1YU16RG5udnRXOUlocFZnM25oUU1aOGt2YzlHeTNrQk42QXhpVkJJdmN0X1NRTFRpZk9kNTVCNnlSd0llUUc3aGZCalN4NnNlM1QxSFpTY2h3MHB0SktnalRneVVHSzhMWFktdGY0YmJKWlM5cllXRW9MSzl5aFFTWlZzeFNvNTRQZndabUNpLUd4QkdKUWtPaGl1Wm9JVDRxaXM4OVZuVWR0Rk9XQ29uaWZQNkdMZzBXQkNwTHc?oc=5",
       "date": "2026-12-19T05:55:09.000Z",
       "topic": "ICAI"
+    },
+    {
+      "title": "MCA Filing Deadline Nears: 7 Checks Before Buying an Old Company",
+      "source": "TICE News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEVVZFktM1E4RmVwTVU5WllVTHRMVUNBLWJPdnJVZ0ZIZWZQbnBUNU56eTBTZUdXSmMxajAxMzhzMm5DdHh3VW9RTk1oZjN2YTItQWRHZ1VoQWxyN3FFWURJcTAzSU5YM21MRnoyTlpaVWctSzdoLU9kODZEWk9YUnZ2SXN3MlBLX0FGaFkweHE?oc=5",
+      "date": "2026-12-19T04:30:37.000Z",
+      "topic": "MCA"
     },
     {
       "title": "FAST-DS 2026: No Income Tax Notice for Foreign Assets Yet? Do Not Mistake Silence for Safety",
@@ -185,11 +206,25 @@
       "topic": "GST"
     },
     {
+      "title": "MCA plans AI-powered MCA 4 U portal to ease filings, detect non-compliance",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVlpfUE9mZ1lzYjBxUGdwZWtXNWktS2FZS1d1QTA3UFBsR3N3Sm5qOEtkZXlPRV9MV2xSQ05YLXZUdHZGdF81WmVCTjFQajhodUg0cnpVdFlqTEtlOFRNcHFyUXRyX0NnUF9jNTU5M21pWkt3VjlxWmlEOGNQNWE2TjVxTjc2MEZjbGo3RG9xUm85NTlFUHlxd3JrbWZDUjBEQWd6LTFZaXhjWGhaMFRIbmhPUWpIMzRxSEg4bWRLQ3V4bUE5LTJ6dDE5elpFMWFMdlZianVzY9IB3AFBVV95cUxQazVhT2J4d0wxdUFRT1lIMU5laC1NWFlOWnhwQ2xFQ25rVG0yb1RhbGp0VWFmN0ZCbDNOOWhYeFM5bUswcVdRYkVqc2JlMDV3TFhmcU1hMThRdUpXcW9oUHUwVXV1VUhrcFBYQzU5UXBnd0NzZFZ2dWFiWXMwWjFFRDZleG0xLVlJenpSRVJuUXQ2TVFMZktVMTdWY1hSRG80NlVQU0RldXJ4VV9oTTd2UndUbGd6SW1GT04tY1pWZlduMERjUVl0Y2N5N016dWpzZnFxeW43YnRZRUtt?oc=5",
+      "date": "2026-12-18T12:32:05.000Z",
+      "topic": "MCA"
+    },
+    {
       "title": "CBIC Chairman inaugurates GST & Customs Pavilion at 45th India International Trade Fair (IITF) 2026, New Delhi",
       "source": "Press Information Bureau",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42bWJSZ3hMbm1qd24yTFczd2lTOU1IZ3dadEpvcWoyRk1OM2ZINFZKd3ZRN2J3SEt2aldESGI5ZHY0OVZoODdvNE04d3NIRDRacWREV2ktOXdBbzZwZkR2dFBkenNrdzg2MWdvV2Q3bE1uT3dYTlFmTVNpZG1NZw?oc=5",
       "date": "2026-12-18T12:26:00.000Z",
       "topic": "Official"
+    },
+    {
+      "title": "MCA to deploy AI for early detection of regulatory violations, streamline company filings: Secretary",
+      "source": "Zee Business",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNFFVenRaSWNEazZ4SmRsTWk3SzVXV2tmQWhsQU12djZIZzR5ZkdoYXVmbDNxYlRvQVFGSXN5VHBLRWVPUHlLelVObGNDbnJ5RmZfV0JOTmpMMXc0eHZuc1YycGNmY3dhOU05Ny1UR0tpY25CQ0o3RldLWHlhNnRtcVBuMGNRWnJ6dzZjblZvU0dobEFSb0pBZ3ZWMWVmMGItZ2pmSjh1TGZMdGQ0VzY3NWdtUUV2RFB0ZThNZ0xyTW9oV0k2MmN4a0pnUTBBcVBsckZkWnhCTGdpZTZ4WU1UeEROeFBrV0RwTV9Hd0o4ZERDRDAtZG1ZYkVR?oc=5",
+      "date": "2026-12-18T12:03:36.000Z",
+      "topic": "MCA"
     },
     {
       "title": "CGST Gandhinagar Commissionerate Shifts Office to New Premises; Taxpayers Advised to Use Revised Communication Address",
@@ -199,6 +234,20 @@
       "topic": "GST"
     },
     {
+      "title": "AI To Transform Indias Corporate Compliance Landscape, MCA Plans Info-Lab To Detect Regulatory Violations",
+      "source": "Free Press Journal",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNU1sdVNWaURoVGFlMVpZa0xfVnFaUDY1bEpQbndKV3Fob2YzeUczbVZNam84dmN0cVhOTUVRX2RVX0lPQjhCdHV0dS1FX0xVdkc4dVhnaVQ5ZXBNVmNGMW9DQmFWUTZuc0p0Q3RFaGFISUU5NVQxOWZXc1lHVTZGMU1tSzdvMHRUNktsRVBaZ0xnNE4tbE92UHBnODBBd1kzczV1TzZXckI2MlNISjZBbi0xZGNlUkMwTWowT3N1ekRKdlF2djBjX2U3WUc5eGFhTU9mblFPbXEtX043NFHSAeMBQVVfeXFMT2xjQVN0RmpncUhmbWg0eUQ3LWVhTktmcXhEMXNjNjdkTVJ4N2Q2MWc2QkNYMy16c0d3RWk3ZVdmbmpRcDVwTjBUU29XSFVNVEstZHplb3ozU25lSE5RWVZ1QWdjVlM5OWpRQ19tejl4M3Z6VXdFMGZEUVNMV3o4bUJnclNwc0FVT3VMUWVmR1lkOG1kVHdKblI4bXg3ekw3b2NaSlVtdlR6RnZQeXhmaEh5N0dZWDcwd1pTOWt3bW9YempWeUQwcXh2UWtnNjV6dkZ3R2xqNmRJVWp1aXc4MS1Wa0U?oc=5",
+      "date": "2026-12-18T10:55:12.000Z",
+      "topic": "MCA"
+    },
+    {
+      "title": "MCA plans AI-based scrutiny of company filings, dedicated lab to assess corporate risks: Secretary",
+      "source": "ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa3Z6a2VCRFVKNjlRYTdvZWlieVV1Zms0LUYyLWxIZnRsdDBNOHZpQmNScWs4S1BxM0k4bUZLdFh2b1U3RjhpY1hmcUl5Z29yMUd0Qy1ycVF2dHVGR1htSmpmRTB6b2UzLS02ZW9ObHZVZ0k0VnNIeXNkUm11eEFYeVlkcFNoNVFoeVlXbVV3ZUVTbU5FdjhRTnllY1dZeUhMQ056SkN3RWZqMUN1cW44clVHOUd3cXdNWDdha2FPeUdMTDh3RThYMDNxaXZfWE1RZVpVd3FmeW9ON0tFSmZQbENn?oc=5",
+      "date": "2026-12-18T10:35:00.000Z",
+      "topic": "MCA"
+    },
+    {
       "title": "Madras HC Sets Aside Prosecution, Rules Delayed TDS Remittance Does Not Justify Criminal Action",
       "source": "SAG Infotech Official Tax Blog",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2trSDN1QWxrMHhYZEhobjJ5dkwtUHpkQklpdlZVUTIxWlhDRVc5SncxVWFVRGRCNVBzRGdiVE9mNG5lejRJdzlPZXhxQ1JWcmZxbENobGp3ZE5WTW44YTRZckdjVzVWWURkYzYwWUQ5WFZLQVQtT3BOYlg3WXVVOVU4TGlPS3dJcDNaajA0ZU9BN2xSblVtLXNQb2l0WFhaV2Fua1p5eEJiR2hKckRGdlJ3?oc=5",
@@ -206,18 +255,18 @@
       "topic": "Income Tax"
     },
     {
-      "title": "NADT-RC, Mumbai commences All-India Training Programme on ‘PRUDENT Leadership for Transforming Tax Administration’ for Principal Commissioners of Income Tax at Nashik",
-      "source": "Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkZnhxblVzQ3dtTVVBdllkclUtbkRZQ0NaNTVqem8tOUt5ZjI3NDdNN1E4bGVLc3A4alBoNzJ5elprVFFMZTZBbm9BVXByQ3JYdDVyV3F0S3VEVUhDaFludXNud3ZkTWVRMkNZSmFVV19ZSVNFVUU4RzkwZUQ?oc=5",
-      "date": "2026-12-18T07:08:00.000Z",
-      "topic": "Official"
-    },
-    {
       "title": "NRI woman gets ₹10.53 lakh tax relief under Section 54 despite not filing ITR: Why ITAT Jaipur ruled in her favour",
       "source": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcUFuSU5LWGdVSUJEeV96b200VC1mWFFRWXk1T1FGTnh6cGYzVU1TSFVYRDkzY2M5X1UtbkdnTkx2NW1PN25nQXVkdU9UM09hS3M3c3R4ZWxsZlduYWVrV3ItSmFTUEk5N01wWnJxNGNlWWpGdXljd3VwOUVYMnB4R0YwM3NFSUxNY3VrMTJ3N2w5TUFMczFrOFRJSkFYWjRReE9BZmtWYk5Kbk1HSm42VFE2NEExNTFlSUplZUNnQkpsV0JHczQzSWxGbFpXbVFVWGVvcV90WG5CYUtfN25sX2ZBR3UxNzV0bzRfZjYzMENueEpJYUt0SUN6VkR4MElWUGp1bXdnNEkxbERv0gGSAkFVX3lxTE9SeGViS0hRZVhqZ29SV2hwX0gzWjJHZzdabmE0X0dtWkVIazRvV2RwQWlTR2p3enNGMDFPZ25LMEY2R1U0RjdOQkV6RTl2U2R1aVR6SkJ2YXBieDVKYS1XcmJVTTVoQXRtenJJTzZtRGJDVVFiTTNSN3NfazE0ODQwaG5NdF90SUxoSFctNUV4V2M2ZF9tYUZNWjYwRzgtWE1YWFRDeFYxcTFaNWs2YnZ0aXppNFpsWk1pYVdqSXRDcVZvMUdvVXpud19fdkdwS29DcVljNkNjU0pERjk0QnJGSlktZndxQ05YbXJkeF9sc2ltN2k0QkhZWFAzeHVQV0twUDMzc29oVTJiS1U4Sm1aMWc?oc=5",
       "date": "2026-12-18T06:19:29.000Z",
       "topic": "Income Tax"
+    },
+    {
+      "title": "ROC inspects company properties at Pahalgam, Khanmoh",
+      "source": "Cross Town News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWZEa09ZU1FXZEl2R2c4Y2ZVUU5KdzRGejFOdEF2TkxuTnppekQ5TnRaSXg1RVp1N0R0SjJ1c3ZKQnZTa0RQQ0x2eDl6dEMzSVB2anhlQnowWEJmbG5XdzA1eTN6ampsbE9mR1hNOG1wcmplU2V6ZWk4V0NPMDVDd3FLMEpkSXN2UXZ6VVVmUld4Sm1UV2kxZTF2ajZwQQ?oc=5",
+      "date": "2026-12-18T05:09:11.000Z",
+      "topic": "MCA"
     },
     {
       "title": "GST reforms, anti-doping law among six bills listed for Winter Session",
@@ -248,6 +297,20 @@
       "topic": "Income Tax"
     },
     {
+      "title": "Brett Buys Roc Houses Ranked #1 Cash Home Buyer in New York for 2026 by Clever Offers",
+      "source": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWjkwaUh1V0xOWjBCZldtTTZQV29DdzlhXy03d1YzMlhWejNDV3gwSEs4M3F2V2g0bmgwNU91ZkI4bklwZjQ4eHBxaFFyaWVNclJFSjVzZWl1anR2Mk53SU5jQkhZNThleXA4UUhmY19GaGNidGt0U3dDV29JdjM2UWRsRjJSRjg4c1lQQXBPWU1yQjA3Q3BYN0p2dG1CNEM1SmoxUlNQOTREMkRFZmVPT3BnbV95N0M3WW9yMVVqaTJ3WVNRTHlfNlJUaGhrSnRoM0E?oc=5",
+      "date": "2026-12-17T19:39:10.000Z",
+      "topic": "MCA"
+    },
+    {
+      "title": "Six Bills On Government’s Agenda For Winter Session; GST Reforms, Anti-doping Law Among Key Proposals",
+      "source": "ETV Bharat",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHFlOUx4cTJRZnNLaTVYaWJySEVjdC1mWF9aa0V2WVBKN1c0ckVFNWdNc3h4WW1QTzJXbjdBUExhcnoxM0lUcEhYSTNUR01mR2hRU3hKa2JraVkyVS1HenRoSkZvQWFURUxTRFpnRWg5Vk53cjllYlBueDRqUFMyOG95Y3NrNlQ5djlOOER4UzNaeGRPam1KVEl2Z3NzZnowOUsyN3RFOV8wOG5NVEliQm9DRU5zeFJYS21kT2xmek9PWXJBOTRGaWdrNmlzRkdrQjlfWEdpdENwZXMyNFHSAeMBQVVfeXFMTmhSVzV1TE1aSjFVZkUxbl93RlVjNHBQS21fZGRiZ0NTRE1MNmVRZWxkZURqaFdMTWVXNllOem55ZnpVOEVuUEdzczNGa0ZWSUZGc01vREo2WXVTUnZWaG5WRldMLTVjZjY5N2JwU2NIa2V3MVVDdHJtTzdIMHg0TDFLSG15SmxMMkt4djRsaDVzSm5MdFc1RGNtSmU0eFhETldXSVRQZGQ0bl9McTQ4dkRFNVFDY19yQ0FveHlBNmVfNW9oMXhNaHl4REJWX2R4eHFFV28xbjVaS2MwMkVaN3F6OHM?oc=5",
+      "date": "2026-12-17T16:26:20.000Z",
+      "topic": "GST"
+    },
+    {
       "title": "UP CM Kamal Yojana Eligibility Alert: Are Women Disqualified From ₹20,000 Grant If They or Their Husbands Pay Income Tax?",
       "source": "Jagran Josh",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY1FudzN5UlNhQ05KMU1UYzVGOXcyQkRrVmxHQ0pMdTJ5RWhHQXJMLWNwQVBxWm5Hd05GaG9PVHBlOGREdlhheVk0X1NOREJlbl9BS1dHTEFqSkZlS3U4N3Y1ajNmRERod1UxcWtNcTZaRmp6NDkwdEUzT2JRU2hkSG9NNmhrWVJSYkdmTk1sem81TW1lM25GMFJxRXBZWGF5SVlmUmFrZ1d1M3FfcGdQWGN1VTJwN3hvRHR2bll3UnROd9IByAFBVV95cUxObE5uSlBkTkdWWVRkRGloNjB0RUdEWnV4Z3dpMG1KMVc1OXltaTdBU1lWeldHTmJIVjh2OVZvbTE5cEsxS3d2VlJSTi1fNHpycF9maEJ1ajJ5LXJpeVJTbFNJUzBQY2gtVHRuc2dBVTNiSjZ0cDZVVVJRYnR1eHBtRGc1WHFiYmdoQVJZcWo5YVZ6RGZDLVZja19IbVNILURVYkRIdzN6NVdQMkl3c1ZxbUJqYThvbW1rLWpjZ2NncUtrME9Rb2dzRQ?oc=5",
@@ -276,6 +339,20 @@
       "topic": "Income Tax"
     },
     {
+      "title": "Maharaja Polyfab awaits RoC orders on three share issues",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0RURVdFMFQydXF2RUdDTmJ5ZnVrXzZ0dWhsY1lTc0xCdkRRdzhXQzdPLWNzTDJGTkNRS3BjSjhvd3VLOVNHalBIVHExUE9aaW1PTVZKUjI2R3hKTTZhOXVxNmlCZGZmYU9aT0UyazhYUU5NRDlfY2NPNzVZeG1GRXh0NExVR3U5cFE2NV90RjUwa05tZ0F1SjBLdw?oc=5",
+      "date": "2026-12-17T11:26:12.000Z",
+      "topic": "MCA"
+    },
+    {
+      "title": "MCA Celebrates 10 Years of IBC: Unlocking Value, Powering Growth and Shaping India’s Insolvency Roadmap for Viksit Bharat 2047",
+      "source": "A2Z Taxcorp LLP",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNF9YeGFySVhDVW1KVndjX2p0dFJYbEtVVXdOMUZXaWZ1UURKUnJlZk1tdkRETmlVTFVINDA5XzNreU5NamlkTlpTQ0RLWXpydkJWUHBkY1RRa1FHWkdlUERGeTVObEZwVHoyTEd6SVpDUG9Rdkg4blM2VmxkZGRwNklzQ1dMQU13NnBvVXVqOHhJb3AtaWdWMExCWThldTFCSmt0VGFZQkk0SVZzdDdsdE1vakdLaUlsYm0xa3FDMzZoTHdmbUUzX3M3WW9mMmdOMmJ5Y2VkcXZiWVVFMFE5dw?oc=5",
+      "date": "2026-12-17T10:38:30.000Z",
+      "topic": "MCA"
+    },
+    {
       "title": "Madras HC Sets Aside Four TDS Cases Against Two Companies' Directors Citing Voluntary Payment",
       "source": "SAG Infotech Official Tax Blog",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUQwcTBSSmJzUlZ4Y0hxUEJfUVpEMGU4bFZBWXU2NDZTQ2ZIMzk0NndLMjVldDVwZll2ci01Rm9pZm1VRFBUeXU1dnZJVDBhSGQyZDR3NHFLb1JLRlM0aTNhTF82OEhVVUFsT3o5MGw1ZTlzUDNKVGd4dDBxbmR4dENseVVtcFkwaEFpempOODYtZi03TFJGdkZLN1hueW9DV01jcmdoZGdJbjJHb0tRdUhEX2E1RXk5eXIwTlNn?oc=5",
@@ -297,6 +374,13 @@
       "topic": "ICAI"
     },
     {
+      "title": "MCA Overseas Listing Rules 2026: Equity Instruments Widened",
+      "source": "IndiaLaw LLP",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlNnb3poalNPVlRPQ1FhWWRXRDVYNGJSOXNhSFVUVHRVak1RQXJxQjI5MUUxUnhkWWNvaHQyQjhHcmFPZmpHYVRVc3NmQjk3cG1kMXlraV9sUG9PUVhqVWxiVWo2cDhJd2hfVldjUDBOS0dZWVN4QUpiMDlGamhSRnVqUTlhNHpBc2h3MUNhR293bFlfRXVFQWpsYWtQRkpVM2xHNi1OWklSd29qazBz?oc=5",
+      "date": "2026-12-16T16:50:09.000Z",
+      "topic": "MCA"
+    },
+    {
       "title": "Chartered Accountant Faces Charges For Rs 931 Crore Illegal Remittance",
       "source": "Rediff.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGtHMFVJcFNuRVpMcE53WkVMVFlkUFBrT1Nsb1V4d0Z6RjRTSEFkbGY5NzRqc3J0X3BMTUpBY0xEeWZRSUR0SWJVXzEtc25iZVNsLVYydHBrbEoxNUNsWUI4d3NiVlhvMGlRR3dsVG96eGFoY2x6TkpBdEdHQmFaSTNVM0JONXZKVUVsNVBvaExvNHlkcVNnX2Z4QTlWck5HMWtsOUZKUmxCX0nSAa4BQVVfeXFMTS16NEFUZzRmdVcwVWk1TTlfbkMzdzdRbDNNOGZtSGVyNDVST3NzN0lvQk1VOGFjOWhsdXlTM09SQ2RiU1BhNWNjQWRhdVBkY3N1aGJfWkNBUC1sNXZwZDBKVWN0Rk9KVjY1OExHUjRwTXhHRHR2ZzJJVjk3Ym5PaGZqSlJfaE92QVBGSjhRdGVvaW9YbEZrbXVHVUtaSnp6Y095OEUwU0ZLenFRanFB?oc=5",
@@ -316,6 +400,20 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKVzNyRG45MXB4TlVtOFRLZnJoTDZLMUVvdWU4RVN3b01lNzYzdFp5LXItT2htWGRKWGFua1E3SWRsR0Zqemd0MHlvOElhdk0yekt6QUE2Uk8ydS1GLXNlajNmS2ptU2V1MVkxYVVfQU1SOEEzWUpZNnBR?oc=5",
       "date": "2026-12-16T12:37:00.000Z",
       "topic": "Official"
+    },
+    {
+      "title": "Partnership Firm to LLP Conversion: Form 17, FiLLiP and Post-Conversion Compliance",
+      "source": "TaxGuru",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdklZV3VFS3BENkRwS3huZHl6ZE5HcHUtY3gxSW4xNWhlYkpvMUhHVkNSUlFrNVVCbWNFbVh6U1lvRWFMSGVvZnFTWW56SkI4LVdvRElHX3BlLXpXRDNvZmNITGlIdmV4Y2UtNzJJeVpsdzVkX3BGSFhmVG1RMjRtUnY1NGR4YzZIbnR5cXU0SVdFSC16ZWdVcE9VX1I2WW9ZX00waFFzWVB1UDMyakE?oc=5",
+      "date": "2026-12-16T10:16:45.000Z",
+      "topic": "MCA"
+    },
+    {
+      "title": "MCA Recruitment 2026: 18 Judicial Member & Other Posts",
+      "source": "FreeJobAlert.Com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmxrQTNDMkM3czVlb3p5ZHlEZmJBUlU2VG12Mk52OWFwTjd1cVlJV1gwSDVqWHhLaHZ0X0ctQ2RlRWdrTFE2bmRsc3VUWXNRTmpKY0VnenYyc1VTcUVoR0pZSURkWjQ5azlHSG0xa1NTNWdvcjlha2tIWUZ4X0tBVHBZRURtbGMyZnJUSUZGem1ONi0xMnhVQmRDc3Y2V1Nz?oc=5",
+      "date": "2026-12-15T11:50:50.000Z",
+      "topic": "MCA"
     },
     {
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
@@ -420,6 +518,13 @@
       "source": "Press Information Bureau",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OYThSNzdhWlNyWExxZkRqaEJNdl9sc3N4U0Q1MmpXVnNpLU1wUFN0V1JFQW9Rc1hMU1V0Zk1vcWdsQnVJQjd3MHNHYnpHWHpMS0xyTjFFMG90VzFRNjJZMXNtWk5UTk1E?oc=5",
       "date": "2026-12-09T11:11:00.000Z",
+      "topic": "Official"
+    },
+    {
+      "title": "Customs officers have seized Ganja/Marijuana weighing 9.04 Kgs at Rajiv Gandhi International Airport from a passenger arriving from Kuala Lumpur, Malaysia",
+      "source": "Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5udnVtaWJaQ1dGNzNlUHRzVC1GTHFJZ1Z5aTU1QmhuakRSNE5kRmkxUlk3bDd3TEFFU0VuUkphZ3NGQmNsa2tPQ2JYYU82YWkwMjJlS1FaT3QxY3lDWmotbEdTcndPYW9ERklFbU5jV0pKcDM0S0x4RGVIa0o?oc=5",
+      "date": "2026-12-07T20:44:33.000Z",
       "topic": "Official"
     }
   ]

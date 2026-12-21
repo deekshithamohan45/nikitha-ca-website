@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { AnimatePresence, m, useScroll, useSpring } from 'framer-motion';
 import { Menu, X, Phone, Mail, MapPin, ArrowUp, Radio, ChevronDown, Clock } from 'lucide-react';
-import { FIRM, SERVICES, LOCATIONS } from '../data';
+import { FIRM, SERVICES } from '../data';
 import { useNews, WhatsAppIcon, LinkedInIcon } from './ui';
 import { getUpcomingDeadlines } from '../lib/updates';
 import { buildPages, pageFor, pageUrl } from '../seo-data';
@@ -243,22 +243,12 @@ function Footer() {
           </ul>
         </div>
         <div>
-          <h3 className="footer-h">Areas we serve</h3>
-          <ul>
-            {LOCATIONS.map((l) => (
-              <li key={l.id}>
-                <Link to={`/areas/${l.id}`}>CA in {l.name}</Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div>
           <h3 className="footer-h">Contact</h3>
           <ul className="contact-list">
             <li>
               <MapPin size={16} />
               <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(FIRM.mapQuery)}`} target="_blank" rel="noopener noreferrer">
-                {FIRM.location} · Get directions
+<span style={{ whiteSpace: 'nowrap' }}>Rajanukunte · Get directions</span>
               </a>
             </li>
             <li>

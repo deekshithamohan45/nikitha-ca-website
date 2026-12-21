@@ -66,7 +66,8 @@ img {
   max-width: 100%;
 }
 .container {
-  width: min(1200px, 100% - 40px);
+  width: 100%;
+  padding-inline: var(--gutter);
   margin-inline: auto;
 }
 .muted {
@@ -1820,7 +1821,7 @@ a.contact-card:hover {
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 0.9fr 1.1fr 1fr 1.3fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1.4fr;
   gap: 36px;
   padding-bottom: 50px;
 }
@@ -2277,11 +2278,31 @@ a.contact-card:hover {
 }
 @media (max-width: 1080px) {
   .footer-grid {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 }
 .scope-item h3,
 .tl-item h3 {
   font-family: var(--sans);
   font-size: 1rem;
+}
+
+/* Home: due dates laid out horizontally below the news */
+.updates-stack {
+  display: grid;
+  gap: 32px;
+}
+.calendar-panel.calendar-wide {
+  position: static;
+}
+.calendar-wide .deadlines {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 12px;
+}
+.calendar-wide .deadline {
+  margin-bottom: 0;
+}
+.calendar-wide .deadlines .fine {
+  grid-column: 1 / -1;
 }

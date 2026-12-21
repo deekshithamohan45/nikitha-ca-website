@@ -248,13 +248,11 @@ export default function Home() {
             text="Fresh GST, Income Tax, MCA and ICAI headlines plus your upcoming compliance due dates — refreshed automatically, no manual updates needed."
             center
           />
-          <div className="updates-layout">
-            <div>
-              <NewsFeed limit={6} />
-            </div>
-            <aside className="calendar-panel">
+          <div className="updates-stack">
+            <NewsFeed limit={8} />
+            <aside className="calendar-panel calendar-wide">
               <h3>Upcoming due dates</h3>
-              <DeadlineList days={45} limit={6} />
+              <DeadlineList days={45} limit={8} />
               <Link to="/updates#calendar" className="btn btn-ghost-dark">
                 Full compliance calendar <ArrowRight size={16} />
               </Link>
