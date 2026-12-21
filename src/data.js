@@ -13,6 +13,7 @@ export const FIRM = {
   phoneRaw: '+916362525474',
   whatsappUrl: 'https://wa.me/916362525474',
   email: 'nikithamuraligowda14@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/ca-nikitha-gowda/',
   hours: 'Mon – Sat · 10:00 AM – 7:00 PM',
   // Web3Forms access key: enquiries are emailed to the account that owns it.
   // It is meant to be public (it can only send mail to that inbox).

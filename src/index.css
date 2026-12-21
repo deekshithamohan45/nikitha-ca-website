@@ -1976,8 +1976,11 @@ a.contact-card:hover {
   }
 }
 @media (max-width: 760px) {
-  .topbar {
+  .tb-tag {
     display: none;
+  }
+  .tb-icons {
+    margin-inline: auto;
   }
 }
 @media (max-width: 640px) {
@@ -2073,4 +2076,88 @@ a.contact-card:hover {
 }
 .btn-wa:hover {
   background: #1ebe5b;
+}
+.btn-linkedin {
+  margin-top: 18px;
+  background: #0a66c2;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  box-shadow: 0 10px 24px -12px rgba(10, 102, 194, 0.7);
+}
+.btn-linkedin:hover {
+  background: #004182;
+}
+
+/* ---------- Top strip: icon-only contact buttons ---------- */
+.topbar {
+  position: relative;
+  z-index: 80;
+}
+.tb-tag {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a9bccd;
+}
+.tb-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
+}
+.tb-icon {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--gold-2);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background 0.25s, color 0.25s, transform 0.25s;
+}
+.tb-icon:hover,
+.tb-icon:focus-visible {
+  background: var(--gold);
+  color: var(--navy);
+  transform: translateY(-2px);
+  outline: none;
+}
+.tb-tip {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translate(-50%, -4px);
+  white-space: nowrap;
+  background: #fff;
+  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.tb-icon:hover .tb-tip,
+.tb-icon:focus-visible .tb-tip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.tb-icons .tb-icon:last-child .tb-tip {
+  left: auto;
+  right: 0;
+  transform: translateY(-4px);
+}
+.tb-icons .tb-icon:last-child:hover .tb-tip,
+.tb-icons .tb-icon:last-child:focus-visible .tb-tip {
+  transform: translateY(0);
+}
+@media (hover: none) {
+  .tb-tip {
+    display: none;
+  }
 }

@@ -5,7 +5,7 @@ import {
   ArrowRight, Check, ChevronDown, Phone, Mail, MapPin, Clock, Send, Briefcase, ExternalLink, User,
 } from 'lucide-react';
 import { FIRM, SERVICES, PRINCIPLES, ARTICLES, OPENINGS, OFFICIAL_PORTALS } from '../data';
-import { Icon, Reveal, SectionHead, PageHero, WhatsAppIcon } from '../components/ui';
+import { Icon, Reveal, SectionHead, PageHero, WhatsAppIcon, LinkedInIcon } from '../components/ui';
 import { NewsFeed, DeadlineList } from '../components/Updates';
 import { ServiceCards, Workflow } from './Home';
 
@@ -51,6 +51,9 @@ export function About() {
                     <dd>{FIRM.location}</dd>
                   </div>
                 </dl>
+                <a href={FIRM.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-linkedin">
+                  <LinkedInIcon size={16} /> View LinkedIn profile
+                </a>
               </div>
             </Reveal>
           </div>
@@ -189,7 +192,7 @@ export function ServiceDetail() {
               <h4>Direct enquiry</h4>
               <p>Share your current status or questions with our Bengaluru desk.</p>
               <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-gold">
-                <Phone size={16} /> {FIRM.phoneDisplay}
+                <Phone size={16} /> Call now
               </a>
               <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
                 <WhatsAppIcon size={16} /> WhatsApp
@@ -323,7 +326,7 @@ function SendError({ text }) {
       <a href={`${FIRM.whatsappUrl}?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer">
         send it on WhatsApp
       </a>{' '}
-      or <a href={`mailto:${FIRM.email}?body=${encodeURIComponent(text)}`}>email {FIRM.email}</a>.
+      or <a href={`mailto:${FIRM.email}?body=${encodeURIComponent(text)}`}>send it by email</a>.
     </p>
   );
 }
@@ -384,8 +387,8 @@ export function Careers() {
               <div className="success">
                 <h3>Application received</h3>
                 <p>
-                  Thank you, {form.name}. Your details have been sent. Please also email your CV to{' '}
-                  <a href={`mailto:${FIRM.email}?subject=${encodeURIComponent('CV: ' + form.name)}`}>{FIRM.email}</a>.
+                  Thank you, {form.name}. Your details have been sent. Please also{' '}
+                  <a href={`mailto:${FIRM.email}?subject=${encodeURIComponent('CV: ' + form.name)}`}>email your CV</a>.
                 </p>
               </div>
             ) : (
@@ -459,10 +462,12 @@ export function Contact() {
   };
 
   const cards = [
-    { icon: Phone, label: 'Call', value: FIRM.phoneDisplay, href: `tel:${FIRM.phoneRaw}` },
+    // Cards say what they do instead of printing the number, email or address.
+    { icon: Phone, label: 'Phone', value: 'Tap to call', href: `tel:${FIRM.phoneRaw}` },
     { icon: WhatsAppIcon, label: 'WhatsApp', value: 'Chat instantly', href: FIRM.whatsappUrl },
-    { icon: Mail, label: 'Email', value: FIRM.email, href: `mailto:${FIRM.email}` },
-    { icon: MapPin, label: 'Office address (tap for directions)', value: FIRM.address.join(', '), href: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(FIRM.mapQuery)}` },
+    { icon: Mail, label: 'Email', value: 'Send an email', href: `mailto:${FIRM.email}` },
+    { icon: LinkedInIcon, label: 'LinkedIn', value: 'View profile', href: FIRM.linkedin },
+    { icon: MapPin, label: 'Office', value: `${FIRM.location} · Get directions`, href: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(FIRM.mapQuery)}` },
     { icon: Clock, label: 'Hours', value: FIRM.hours },
   ];
 

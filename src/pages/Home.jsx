@@ -298,7 +298,7 @@ export default function Home() {
           </Reveal>
           <Reveal delay={0.15} className="cta-actions">
             <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-gold">
-              <Phone size={18} /> {FIRM.phoneDisplay}
+              <Phone size={18} /> Call now
             </a>
             <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
               <WhatsAppIcon size={18} /> WhatsApp

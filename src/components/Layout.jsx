@@ -3,7 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion';
 import { Menu, X, Phone, Mail, MapPin, ArrowUp, Radio, ChevronDown, Clock } from 'lucide-react';
 import { FIRM, SERVICES } from '../data';
-import { useNews, WhatsAppIcon } from './ui';
+import { useNews, WhatsAppIcon, LinkedInIcon } from './ui';
 import { getUpcomingDeadlines } from '../lib/updates';
 import { pageFor, pageUrl } from '../seo-data';
 
@@ -79,25 +79,51 @@ function NewsTicker() {
   );
 }
 
+// Top strip: icon-only contact buttons (details are not printed on screen;
+// each icon opens the right app, and hovering shows a short label).
+const TOP_ICONS = [
+  {
+    label: 'Office location',
+    Icon: MapPin,
+    href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(FIRM.mapQuery)}`,
+    external: true,
+  },
+  { label: 'Office hours', Icon: Clock, to: '/contact', tip: FIRM.hours },
+  { label: 'Send an email', Icon: Mail, href: `mailto:${FIRM.email}` },
+  { label: 'Call', Icon: Phone, href: `tel:${FIRM.phoneRaw}` },
+  { label: 'Chat on WhatsApp', Icon: WhatsAppIcon, href: FIRM.whatsappUrl, external: true },
+  { label: 'LinkedIn profile', Icon: LinkedInIcon, href: FIRM.linkedin, external: true },
+];
+
 function TopBar() {
   return (
     <div className="topbar">
       <div className="topbar-inner">
-        <div className="tb-group">
-          <span>
-            <MapPin size={14} /> {FIRM.location}
-          </span>
-          <span>
-            <Clock size={14} /> {FIRM.hours}
-          </span>
-        </div>
-        <div className="tb-group">
-          <a href={`mailto:${FIRM.email}`}>
-            <Mail size={14} /> {FIRM.email}
-          </a>
-          <a href={`tel:${FIRM.phoneRaw}`}>
-            <Phone size={14} /> {FIRM.phoneDisplay}
-          </a>
+        <span className="tb-tag">Chartered Accountant · Bengaluru</span>
+        <div className="tb-icons">
+          {TOP_ICONS.map(({ label, Icon, href, to, external, tip }) => {
+            const content = (
+              <>
+                <Icon size={15} />
+                <span className="tb-tip">{tip || label}</span>
+              </>
+            );
+            return to ? (
+              <Link key={label} to={to} className="tb-icon" aria-label={label}>
+                {content}
+              </Link>
+            ) : (
+              <a
+                key={label}
+                href={href}
+                className="tb-icon"
+                aria-label={label}
+                {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+              >
+                {content}
+              </a>
+            );
+          })}
         </div>
       </div>
     </div>
@@ -170,7 +196,7 @@ function Navbar() {
               </motion.div>
             ))}
             <a href={`tel:${FIRM.phoneRaw}`} className="btn btn-primary">
-              <Phone size={16} /> {FIRM.phoneDisplay}
+              <Phone size={16} /> Call now
             </a>
           </motion.nav>
         )}
@@ -216,19 +242,25 @@ function Footer() {
             <li>
               <MapPin size={16} />
               <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(FIRM.mapQuery)}`} target="_blank" rel="noopener noreferrer">
-                {FIRM.address.join(', ')}
+                {FIRM.location} · Get directions
               </a>
             </li>
             <li>
-              <Phone size={16} /> <a href={`tel:${FIRM.phoneRaw}`}>{FIRM.phoneDisplay}</a>
+              <Phone size={16} /> <a href={`tel:${FIRM.phoneRaw}`}>Call us</a>
             </li>
             <li>
-              <Mail size={16} /> <a href={`mailto:${FIRM.email}`}>{FIRM.email}</a>
+              <Mail size={16} /> <a href={`mailto:${FIRM.email}`}>Send an email</a>
             </li>
             <li>
               <WhatsAppIcon size={16} />{' '}
               <a href={FIRM.whatsappUrl} target="_blank" rel="noopener noreferrer">
                 WhatsApp chat
+              </a>
+            </li>
+            <li>
+              <LinkedInIcon size={16} />{' '}
+              <a href={FIRM.linkedin} target="_blank" rel="noopener noreferrer">
+                LinkedIn profile
               </a>
             </li>
           </ul>
