@@ -47,3 +47,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # After a code change goes live, tell Bing/IndexNow about the pages.
+  # Skipped on the 4-hourly news refresh so search engines are not pinged too often.
+  indexnow:
+    needs: deploy
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Submit pages to IndexNow
+        run: node scripts/indexnow.mjs
+        continue-on-error: true
